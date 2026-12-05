@@ -91,7 +91,6 @@ Website juga dapat dijalankan menggunakan ekstensi Live Server pada Visual Studi
 Website dikembangkan dengan memperhatikan tampilan pada berbagai ukuran layar, termasuk:
 
 - Desktop
-- Tablet
 - Smartphone
 
 ## 📚 Informasi Proyek
