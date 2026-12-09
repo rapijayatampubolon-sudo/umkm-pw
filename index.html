@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pesan PonSai | Order PonSai</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="site-shell">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Pesan Santai, kembali ke beranda" data-action="home">
+                <span class="brand-mark" aria-hidden="true">PonSai</span>
+                <span><strong>Pesan PonSai</strong><small>Makanan &amp; minuman</small></span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+                <a href="#menu" data-nav="menu">Menu</a>
+                <a href="#tentang" data-nav="tentang">Tentang</a>
+                <a href="#kontak" data-nav="kontak">Kontak</a>
+            </nav>
+
+            <div class="top-actions">
+                <span class="role-indicator" id="role-indicator">Pelanggan</span>
+                <button class="button button-primary button-small" id="switch-role" type="button">Masuk</button>
+            </div>
+        </header>
+
+        <main id="app" class="page-content">
+            <section class="login-view" id="login-view" aria-labelledby="login-title">
+
+                <div class="login-copy">
+                    <h1 id="login-title">Pesan langsung di meja, tanpa harus ngantri.</h1>
+                    <p>Pilih menu, masukin nomor meja, tinggal bayar lalu nikmati pesananmu!</p>
+                    <div class="login-highlights">
+                        <span>Gak perlu ngantri</span><span>QRIS atau tunai</span><span>Sat set</span>
+                    </div>
+                </div>
+
+                <div class="login-panel">
+                    <h2>Masuk</h2>
+                    <p class="muted">Pelanggan bisa langsung pesan.</p>
+                    <button class="role-card role-customer" type="button" data-action="enter-customer">
+                        <span class="role-icon" aria-hidden="true">👤</span><span><strong>Masuk sebagai pelangan</strong><small>Lihat menu dan buat pesanan</small></span><span class="arrow" aria-hidden="true">→</span>
+                    </button>
+
+                    <div class="form-divider"><span>Staff Only</span></div>
+                    <form id="staff-login" class="staff-form">
+                        <label for="staff-role">Peran</label>
+                        <select id="staff-role" name="role">
+                            <option value="kasir">Kasir</option><option value="dapur">Dapur</option><option value="pengelola">Pengelola</option>
+                        </select>
+
+                        <label for="staff-password">Kata sandi</label>
+                        <input id="staff-password" name="password" type="password" placeholder="Kata sandi sesuai peran" autocomplete="current-password" required>
+                        <!-- <p class="helper-text">Akun percobaan: kasir123, dapur123, pengelola123</p> -->
+                         <button class="button button-primary button-full" type="submit">Masuk ke dashboard</button>
+                         <p class="form-error" id="login-error" role="alert"></p>
+                    </form>
+                </div>
+            </section>
+
+            <section class="view hidden" id="customer-view">
+                <section class="welcome-banner" aria-labelledby="customer-title">
+
+                    <div>
+                        <h1 id="customer-title">Makan apa hari ini?</h1>
+                        <p>Pilih menu dibawah.</p>
+                        <a class="button button-primary" href="#menu-list">Lihat menu</a>
+                    </div>
+                    
+                    <div class="banner-art" aria-hidden="true"><span>🍜</span><span>🥤</span><span>🍟</span></div>
+                </section>
+
+                <div class="section-heading" id="menu-list">
+                    <div>
+                        <h2>Daftar Menu</h2>
+                    </div>
+                    <span class="section-note">Ketuk &ldquo;Tambah&rdquo; untuk masukkan ke keranjang</span>
+                </div>
+
+                <div class="menu-layout" id="menu">
+                    <div class="menu-area">
+                        <div class="category-pills" role="group" aria-label="Kategori menu">
+                            <button class="category-pill active" type="button" aria-pressed="true">Semua menu</button>
+                            <button class="category-pill" type="button" disabled title="Belum tersedia">Makanan</button>
+                            <button class="category-pill" type="button" disabled title="Belum tersedia">Minuman</button>
+                        </div>
+
+                        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+                    </div>
+
+                    <aside class="cart-panel" aria-label="Keranjang pesanan">
+                        <div class="panel-heading">
+                            <div>
+                                <h3>Keranjang</h3>
+                            </div>
+                            <span class="cart-count" id="cart-count" aria-label="Jumlah item di keranjang">0</span>
+                        </div>
+
+                        <label for="table-number">Nomor meja</label>
+                        <input id="table-number" type="number" min="1" max="100" value="1" inputmode="numeric">
+                        
+                        <div class="cart-item" id="cart-items" aria-live="polite">
+                            <p class="empty-cart">Keranjang masih kosong</p>
+                        </div>
+
+                        <div class="cart-total">
+                            <span>Total</span>
+                            <strong id="cart-total">Rp 0</strong>
+                        </div>
+
+                        <label for="payment-method">Cara bayar</label>
+
+                        <select id="payment-method">
+                            <option value="Tunai">Tunai</option>
+                            <option value="QRIS">QRIS</option>
+                        </select>
+
+                        <button class="button button-primary button-full" id="place-holder" type="button" disabled>Pesan</button>
+                        <p class="helper-text">Konfirmasi pesanan dikasir sebelum pesanan di proses</p>
+                    </aside>
+                </div>
+
+                <section class="bottom-promo" id="tentang" aria-labelledby="tentang-title">
+                    <div>
+                        <h2 id="tentang-title">Tentang PonSai</h2>
+                        <p>Tempat paling tepat untuk nongkrong bareng teman juga mengerjakan tugas kuliah.
+                            Pesan lewat halaman ini biar gak perlu ngantri.
+                        </p>
+                    </div>
+
+                    <div class="promo-emoji" aria-hidden="true">🏡 🍽️</div>
+                </section>
+            </section>
+
+            <!--Kerjain dari Dashboard staff sampai selesai aja lagi sis, ntar jangan lupa dihapus komen aku-->
+        </main>
+    </div>
+</body>
+</html>
