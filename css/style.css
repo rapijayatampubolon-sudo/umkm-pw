@@ -110,3 +110,219 @@ body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system
 .menu-card-body{padding:12px}
 
 .order-actions .button{width:100%}
+
+/* ORANG 4 - CSS PELANGGAN, KERANJANG, DASHBOARD & RESPONSIVE */
+h1,h2,h3,p{margin-top:0}
+
+h1,h2{font-family:Georgia,"Palatino Linotype","Book Antiqua",Palatino,serif;color:var(--coffee)}
+
+h1{font-size:clamp(30px,4vw,46px);line-height:1.16;margin-bottom:14px}
+
+h2{font-size:25px;margin-bottom:9px}
+
+h3{font-family:Georgia,"Palatino Linotype","Book Antiqua",Palatino,serif;font-size:15px;color:var(--coffee);margin-bottom:7px}
+
+.welcome-banner{min-height:220px;background:#94906a;border:2px solid #5b230b;border-radius:14px;padding:34px 42px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;gap:20px}
+
+.welcome-banner h1{font-size:34px;margin-bottom:8px;color:#240d03}
+
+.welcome-banner p{color:#240d03;font-size:12px;margin-bottom:18px}
+
+.welcome-banner .button-primary{background:#5b230b;color:#fbf7ec;border-color:#240d03;text-decoration:none}
+
+.welcome-banner .button-primary:hover{background:#e5d8b2;color:#240d03}
+
+.banner-art{width:240px;height:150px;border-radius:50%;background:#e5d8b2;border:2px solid #5b230b;display:flex;align-items:center;justify-content:center;gap:8px;transform:rotate(-8deg);flex-shrink:0}
+
+.banner-art span{font-size:50px;filter:drop-shadow(0 6px 4px rgba(36,13,3,.25))}
+
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin:36px 0 16px;gap:12px}
+
+.section-heading h2{margin:0}
+
+.section-note{font-size:10px;color:#4f4c33;font-weight:700}
+
+.menu-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+
+.category-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:15px}
+
+.category-pill{border:1px solid #94906a;background:#fbf7ec;border-radius:20px;padding:8px 14px;font:600 10px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:#5b230b;cursor:pointer}
+
+.category-pill:disabled{opacity:.5;cursor:not-allowed}
+
+.category-pill.active{background:#94906a;color:#240d03;border-color:#5b230b}
+
+.menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+
+.menu-card{background:#fbf7ec;border:1px solid #94906a;border-radius:11px;overflow:hidden;transition:.2s}
+
+.menu-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+
+.food-visual{height:115px;background:#94906a;border-bottom:1px solid #5b230b;display:grid;place-items:center;position:relative}
+
+.food-emoji{font-size:53px;filter:drop-shadow(0 6px 4px rgba(36,13,3,.25))}
+
+.food-status{position:absolute;top:10px;right:10px;font-size:8px;font-weight:700;background:#fbf7ec;border:1px solid #5b230b;border-radius:20px;padding:5px 8px;color:#240d03}
+
+.food-status.unavailable{color:#8f240b;border-color:#8f240b}
+
+.menu-card-title{display:flex;align-items:start;justify-content:space-between;gap:8px}
+
+.menu-card-title h3{font-family:Georgia,"Palatino Linotype","Book Antiqua",Palatino,serif;font-size:13px;font-weight:700;margin:0;color:#5b230b}
+
+.menu-price{font-size:11px;font-weight:700;color:#935a2a;white-space:nowrap}
+
+.menu-description{font-size:10px;line-height:1.45;color:#240d03;min-height:27px;margin:8px 0}
+
+.menu-card-footer{display:flex;align-items:center;justify-content:space-between;gap:6px}
+
+.availability{font-size:9px;color:#4f4c33;font-weight:600}
+
+.availability.unavailable{color:#8f240b}
+
+.cart-panel{background:#fbf7ec;border:2px solid #94906a;border-radius:12px;padding:18px;position:sticky;top:16px;box-shadow:var(--shadow)}
+
+.panel-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+
+.panel-heading h3{font-size:18px;margin:0;color:#5b230b}
+
+.cart-count{width:24px;height:24px;background:#94906a;border:1px solid #5b230b;color:#240d03;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:700}
+
+#cart-items{display:block;margin:14px 0}
+
+.empty-cart{text-align:center;color:#4f4c33;font-size:10px;padding:20px 5px;margin:0}
+
+#cart-items .cart-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #e5d8b2}
+
+.cart-item strong,.cart-item small{display:block}
+
+.cart-item strong{font-family:Georgia,"Palatino Linotype","Book Antiqua",Palatino,serif;font-size:11px;color:#5b230b}
+
+.cart-item small{font-size:10px;font-weight:600;color:#4f4c33;margin-top:4px}
+
+.quantity-control{display:flex;align-items:center;gap:8px}
+
+.quantity-control button{width:22px;height:22px;border:1px solid #94906a;background:#e5d8b2;color:#240d03;border-radius:6px;cursor:pointer;font-weight:700}
+
+.quantity-control span{font-size:10px;font-weight:700;color:#240d03}
+
+.cart-total{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid #94906a;margin-top:8px;font-size:10px;color:#240d03}
+
+.cart-total strong{font-size:17px;font-weight:700;color:#5b230b}
+
+.cart-panel select{margin-bottom:14px}
+
+.bottom-promo{margin-top:30px;background:#94906a;border:2px solid #5b230b;border-radius:12px;padding:24px 30px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+
+.bottom-promo h2{font-size:21px;margin-bottom:5px;color:#240d03}
+
+.bottom-promo p{font-size:11px;color:#240d03;margin:0;line-height:1.6}
+
+.promo-emoji{font-size:38px;background:#e5d8b2;border:1px solid #5b230b;padding:17px 28px;border-radius:12px;flex-shrink:0}
+
+.button-secondary{background:#e5d8b2;color:#240d03;border:1px solid #5b230b}
+
+.button-secondary:hover:not(:disabled){background:#5b230b;color:#fbf7ec}
+
+.staff-banner{min-height:auto;padding:26px 34px;margin-bottom:22px}
+
+.staff-banner p{margin-bottom:0}
+
+.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:24px}
+
+.stat-card,.manager-card{background:#fbf7ec;border:1px solid #94906a;border-radius:11px;padding:18px;margin-bottom:14px}
+
+.stat-card{margin-bottom:0}
+
+.stat-label{display:block;font-size:10px;font-weight:700;color:#4f4c33;margin-bottom:8px}
+
+.stat-value{font-family:Georgia,"Palatino Linotype","Book Antiqua",Palatino,serif;font-size:22px;color:var(--coffee)}
+
+.staff-panel{margin-top:16px}
+
+.staff-panel .section-heading{margin-top:12px}
+
+.table-wrap{overflow:auto;background:#fbf7ec;border:1px solid #94906a;border-radius:10px}
+
+.data-table{border-collapse:collapse;width:100%;min-width:580px;font-size:11px}
+
+.data-table th,.data-table td{text-align:left;padding:13px 15px;border-bottom:1px solid #e5d8b2}
+
+.data-table th{background:#94906a;color:#240d03;font-size:10px}
+
+.data-table td{color:#240d03}
+
+.empty-state{text-align:center;padding:40px 20px;color:#240d03;background:#fbf7ec;border:1px dashed #94906a;border-radius:10px;font-size:11px;margin-top:12px}
+
+.kitchen-board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+
+.kitchen-column{background:#fbf7ec;border:1.5px solid #94906a;border-radius:12px;padding:16px}
+
+.kitchen-column h3{display:flex;align-items:center;justify-content:space-between;padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid #e5d8b2}
+
+.column-count{background:#94906a;color:#240d03;border:1px solid #5b230b;border-radius:20px;padding:2px 9px;font-size:10px}
+
+.kitchen-list{display:grid;gap:10px}
+
+.manager-layout{display:grid;grid-template-columns:1fr 1.6fr;gap:18px;margin-bottom:18px;align-items:start}
+
+.summary-list{margin:0}
+
+.summary-list>div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #e5d8b2;font-size:11px}
+
+.summary-list>div:last-child{border-bottom:0}
+
+.summary-list dt{color:#4f4c33}
+
+.summary-list dd{margin:0;font-weight:700;color:#5b230b}
+
+.menu-form{margin-bottom:18px}
+
+.menu-form label{display:block;font-size:10px;font-weight:700;color:#5b230b;margin:10px 0 6px}
+
+.menu-form input{width:100%;padding:10px 12px;border:1px solid #94906a;border-radius:7px;background:#fff;color:#240d03;font-size:12px}
+
+.form-actions{display:flex;gap:10px;margin-top:14px}
+
+.status-badge{font-size:9px;font-weight:700;padding:6px 9px;border-radius:20px;background:#e5d8b2;border:1px solid #935a2a;color:#5b230b;white-space:nowrap}
+
+.status-badge.done{background:#94906a;border-color:#5b230b;color:#240d03}
+
+.brand-mark{width:auto;padding:0 10px;font-size:12px}
+
+@media(max-width:900px){
+  .menu-layout{grid-template-columns:1fr}
+  .cart-panel{position:static}
+  .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .login-view{gap:5%;padding-inline:1%}
+  .stat-grid{grid-template-columns:repeat(2,1fr)}
+  .kitchen-board,.manager-layout{grid-template-columns:1fr}
+}
+
+@media(max-width:620px){
+  .topbar{height:65px;padding:0 16px}
+  .main-nav,.role-indicator{display:none}
+  .page-content{width:92%;padding:24px 0 38px}
+  .login-view{display:block;padding:24px 0}
+  .login-copy{margin:12px 0 30px}
+  .login-copy h1{font-size:34px}
+  .login-panel{padding:22px}
+  .welcome-banner{padding:25px 22px;min-height:190px}
+  .welcome-banner h1{font-size:27px}
+  .banner-art{width:110px;height:100px}
+  .banner-art span{font-size:26px}
+  .section-heading{align-items:start;gap:10px}
+  .section-heading h2{font-size:21px}
+  .section-note{display:none}
+  .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .food-visual{height:90px}
+  .food-emoji{font-size:40px}
+  .menu-card-body{padding:10px}
+  .menu-card-title{display:block}
+  .menu-card-title h3{margin-bottom:5px}
+  .menu-description{min-height:35px}
+  .menu-card-footer{align-items:start;flex-direction:column}
+  .bottom-promo{padding:20px;gap:8px}
+  .promo-emoji{font-size:25px;padding:12px}
+  .stat-grid{grid-template-columns:1fr}
+}
