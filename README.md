@@ -1,16 +1,16 @@
-# 🍽️ Website UMKM Kuliner
+# 🍽️ PonSai
 
-Repository ini berisi source code pengembangan website untuk salah satu UMKM di bidang kuliner. Proyek ini dibuat sebagai bagian dari tugas perkuliahan dengan tujuan membantu UMKM memanfaatkan teknologi digital sebagai media informasi dan promosi usaha.
+Repository ini berisi source code pengembangan website PonSai yang merupakan salah satu UMKM di bidang kuliner. Proyek ini dibuat sebagai bagian dari tugas perkuliahan dengan tujuan membantu UMKM memanfaatkan teknologi digital sebagai media informasi, promosi, dan pelayanan pemesanan usaha.
 
 Website dirancang dengan memperhatikan karakteristik, identitas, dan kebutuhan UMKM yang menjadi objek pengembangan.
 
 ## 📌 Tentang Proyek
 
-Website UMKM Kuliner merupakan website profil usaha yang dirancang untuk memperkenalkan bisnis kuliner kepada masyarakat secara digital.
+Website UMKM Kuliner PonSai merupakan website profil usaha yang dilengkapi dengan sistem pemesanan digital untuk mempermudah pelanggan melakukan pemesanan langsung dari meja tanpa harus menunggu antrean.
 
-Melalui website ini, pengunjung dapat mengetahui informasi mengenai usaha, melihat produk atau menu yang tersedia, menikmati galeri foto, serta melakukan pemesanan melalui WhatsApp.
+Selain menyediakan informasi mengenai usaha dan produk, website ini juga dilengkapi dengan sistem pengelolaan pesanan melalui dashboard kasir sehingga proses penerimaan dan pemantauan pesanan dapat dilakukan secara lebih terstruktur.
 
-Desain dan tampilan website akan disesuaikan dengan identitas visual serta karakteristik UMKM yang menjadi objek proyek.
+Desain dan tampilan website disesuaikan dengan identitas visual serta karakteristik UMKM yang menjadi objek proyek.
 
 ## 🎯 Tujuan Pengembangan
 
@@ -23,7 +23,7 @@ Desain dan tampilan website akan disesuaikan dengan identitas visual serta karak
 ## ✨ Fitur Website
 
 - **Beranda (Home)**  
-  Menampilkan halaman utama sebagai pengenalan usaha dan informasi penting.
+  Menampilkan halaman utama website serta menyediakan akses login untuk pelanggan, kasir, dan pengelola.
 
 - **Tentang Kami (About Us)**  
   Menampilkan profil, sejarah singkat, dan informasi mengenai UMKM.
@@ -37,8 +37,19 @@ Desain dan tampilan website akan disesuaikan dengan identitas visual serta karak
 - **Kontak dan Lokasi**  
   Menyediakan informasi kontak serta lokasi usaha agar mudah ditemukan pelanggan.
 
-- **Pemesanan WhatsApp**  
-  Memudahkan pelanggan melakukan pemesanan dengan mengarahkan mereka langsung ke WhatsApp UMKM.
+- **Pemesanan Digital**  
+  Memungkinkan pelanggan melakukan pemesanan menu langsung dari meja melalui website tanpa harus menunggu antrean.
+
+- **Dashboard Kasir**  
+  Menyediakan halaman khusus kasir untuk mengelola pesanan yang masuk, meliputi:
+    - Pesanan masuk untuk melihat pesanan baru.
+    - Pesanan aktif untuk memantau pesanan yang sedang diproses.
+    - Ketersediaan menu untuk mengelola status ketersediaan menu.
+    - Ringkasan jumlah pesanan yang menunggu konfirmasi, sedang diproses, dan selesai hari ini.
+    - Informasi pendapatan hari ini.
+
+- **Dashboard Pengelola**  
+  Menyediakan akses bagi pengelola untuk mendukung pengelolaan dan pemantauan operasional usaha.
 
 ## 🛠️ Teknologi yang Digunakan
 
