@@ -369,7 +369,14 @@ h3{font-family:Georgia,"Palatino Linotype","Book Antiqua",Palatino,serif;font-si
 
 .dashboard-heading p{font-size:11px;margin:0}
 
-.dashboard-tag{background:#fff0df;color:var(--orange);padding:8px 12px;border-radius:20px;font-size:9px;font-weight:700}
+.dashboard-tag {
+    background: #5b230b;
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+}
 
 .staff-tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);margin-bottom:20px}
 
@@ -999,21 +1006,14 @@ button.role-card.role-customer > .arrow {
 .menu-card .food-status.unavailable {
     color: #8f240b;
 }
-
-
-
-/* ==========================================================
-   TOMBOL "LIHAT MENU" PADA BANNER PELANGGAN SAJA
-   Normal: olive seperti tombol Keluar.
-   Interaksi: cokelat saat hover/focus/klik.
-   ========================================================== */
+/* TOMBOL LIHAT MENU */
 .welcome-banner a.button-primary {
     width: auto;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: #94906a;
-    color: #240d03;
+    background: #5b230b;
+    color: #e5d8b2;
     border: 1px solid #5b230b;
     text-decoration: none;
     transition: background-color .18s ease, color .18s ease,
@@ -1023,8 +1023,8 @@ button.role-card.role-customer > .arrow {
 .welcome-banner a.button-primary:hover,
 .welcome-banner a.button-primary:focus-visible,
 .welcome-banner a.button-primary:active {
-    background: #5b230b;
-    color: #fbf7ec;
+    background: #e5d8b2;
+    color: #5b230b;
     border-color: #5b230b;
 }
 

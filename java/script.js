@@ -1,6 +1,6 @@
 "use strict";
 
-const STORAGE_KEY = "santaiorder_demo_v1";
+const STORAGE_KEY = "santaiorder";
 
 // ==================================================
 // DAFTAR MENU PONSAI
@@ -280,12 +280,7 @@ function showPaymentModal(order) {
 
             <strong>${money(order.total)}</strong>
 
-            <p>QRIS DEMO — belum terhubung ke penyedia pembayaran.</p>
-
-            <small>
-              Untuk transaksi nyata, QR harus diganti dengan QRIS resmi
-              dari payment gateway.
-            </small>
+            <p>QRIS pembayaran PonSai.</p>
           </div>
         `
         : `
