@@ -8,23 +8,325 @@ const STORAGE_KEY = "santaiorder";
 // ==================================================
 
 const initialMenu = [
+  // Makanan
+  // AYAM
     {
         id: 1,
-        name: "Nama Makanan",
+        name: "Ayam Bakar",
+        price: 25000,
+        category: "makanan",
+        available: true,
+        image: "gambar/AYAM/ayam_bakar.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+    {
+        id: 2,
+        name: "Ayam Sambal Hijau",
+        price: 25000,
+        category: "makanan",
+        available: true,
+        image: "gambar/AYAM/ayam_cabe_ijo.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+    {
+        id: 3,
+        name: "Ayam Goreng",
+        price: 25000,
+        category: "makanan",
+        available: true,
+        image: "gambar/AYAM/ayam_goreng.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+    {
+        id: 4,
+        name: "Ayam Penyet",
+        price: 25000,
+        category: "makanan",
+        available: true,
+        image: "gambar/AYAM/ayam_penyet.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+    {
+        id: 5,
+        name: "Ati Ampela Bakar",
+        price: 20000,
+        category: "makanan",
+        available: true,
+        image: "gambar/AYAM/ati_ampela_bakar.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+    {
+        id: 6,
+        name: "Ati Ampela Goreng",
+        price: 20000,
+        category: "makanan",
+        available: true,
+        image: "gambar/AYAM/ati_ampela_goreng.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+    {
+        id: 7,
+        name: "Sop Ayam",
+        price: 25000,
+        category: "makanan",
+        available: true,
+        image: "gambar/AYAM/sop_ayam.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+    // Nasi dan Mie 
+    {
+        id: 8,
+        name: "Nasi Putih",
+        price: 6000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/nasi_putih.jpg",
+    },
+
+    {
+        id: 9,
+        name: "Nasi Goreng",
         price: 15000,
         category: "makanan",
         available: true,
-        emoji: "🍜",
-        image: "images/makanan-1.jpg",
-        description: "Deskripsi makanan"
+        image: "gambar/NASI DAN MIE/nasi_goreng.jpg",
+    },
+    {
+        id: 10,
+        name: "Nasi Goreng Kampung",
+        price: 20000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/nasi_goreng_kampung.jpg",
+    },
+    {
+        id: 11,
+        name: "Nasi Goreng Seafood",
+        price: 25000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/nasi_goreng_seafood.jpg",
+    },
+    {
+        id: 12,
+        name: "Kwetiau Basah",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/kwetiau_basah.jpg",
+    },
+    {
+        id: 13,
+        name: "Kwetiau Kering",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/kwetiau_kering.jpg",
+    },
+    {
+        id: 14,
+        name: "Mie Rebus",
+        price: 12000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/mie_rebus.jpg",
+    },
+    {
+        id: 15,
+        name: "Mie Goreng",
+        price: 12000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/mie_goreng.jpg",
+    },
+    {
+        id: 16,
+        name: "Bakso Ikan",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/bakso_ikan.jpg",
+    },
+    {
+        id: 17,
+        name: "Bakso Daging",
+        price: 20000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/bakso_daging.jpg",
+    },
+    {
+        id: 18,
+        name: "Tekwan",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/tekwan.jpg",
+    },
+    {
+        id: 19,
+        name: "Soto Medan",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/NASI DAN MIE/soto_medan.jpg",
+    },
+    // IKAN
+        {
+        id: 20,
+        name: "Ikan Lebam",
+        price: 0 /Ukuran,
+        category: "makanan",
+        available: true,
+        image: "gambar/IKAN/ikan_lebam.jpg",
+        description: "Harga berdasarkan ukuran ikan, sudah termasuk nasi"
+    },
+        {
+        id: 21,
+        name: "Ikan Pari",
+        price: 0 /Ukuran,
+        category: "makanan",
+        available: true,
+        image: "gambar/IKAN/ikan_pari.jpg",
+        description: "Harga berdasarkan ukuran ikan, sudah termasuk nasi"
+    },
+        {
+        id: 22,
+        name: "Ikan Putih",
+        price:  0 /Ukuran,
+        category: "makanan",
+        available: true,
+        image: "gambar/IKAN/ikan putih.jpg",
+        description: "Harga berdasarkan ukuran ikan, sudah termasuk nasi"
+    },
+        {
+        id: 23,
+        name: "Ikan Selar",
+        price: 0 /Ukuran,
+        category: "makanan",
+        available: true,
+        image: "gambar/IKAN/ikan_selar.jpg",
+        description: "Harga berdasarkan ukuran ikan, sudah termasuk nasi"
+    },
+    // TONGSENG
+        {
+        id: 24,
+        name: "Tongseng Ayam",
+        price: 30000,
+        category: "makanan",
+        available: true,
+        image: "gambar/TONGSENG/tongseng_ayam.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+        {
+        id: 25,
+        name: "Tongseng Daging",
+        price: 40000,
+        category: "makanan",
+        available: true,
+        image: "gambar/TONGSENG/tongseng_daging.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+    // Sayur dan Tumis
+        {
+        id: 26,
+        name: "Cah Kangkung",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/SAYUR & TUMIS/cah_kangkung.jpg",
+    },
+    // Seafood
+        {
+        id: 27,
+        name: "Cumi Bakar",
+        price: 45000,
+        category: "makanan",
+        available: true,
+        image: "gambar/SEAFOOD/cumi_bakar.jpg",
+        description: "Harga sudah termasuk nasi"
+    },
+    // Cemilan
+        {
+        id: 28,
+        name: "Bakwan",
+        price: 12000,
+        category: "makanan",
+        available: true,
+        image: "gambar/CEMINAL/bakwan.jpg",
+    },
+        {
+        id: 29,
+        name: "Tahu / Tempe Goreng",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/CEMILAN/tahu_tempe_goreng.jpg",
+    },
+        {
+        id: 30,
+        name: "Bakso Bakar",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/CEMILAN/bakso_bakar.jpg",
+    },
+        {
+        id: 31,
+        name: "Pisang Keju",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/CEMILAN/pisang_keju.jpg",
+    },
+        {
+        id: 32,
+        name: "Tela Tela",
+        price: 12000,
+        category: "makanan",
+        available: true,
+        image: "gambar/CEMILAN/tela_tela.jpg",
+    },
+        {
+        id: 33,
+        name: "Kentang Goreng",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/CEMILAN/kentang_goreng.jpg",
+    },
+        {
+        id: 34,
+        name: "Sosis Bakar",
+        price: 15000,
+        category: "makanan",
+        available: true,
+        image: "gambar/CEMILAN/sosis bakar.jpg",
+    },
+        {
+        id: 35,
+        name: "Cireng",
+        price: 12000,
+        category: "makanan",
+        available: true,
+        image: "gambar/CEMILAN/cireng.jpg",
+    },
+        {
+        id: 36,
+        name: "Kerupuk Emping",
+        price: 10000,
+        category: "makanan",
+        available: true,
+        image: "gambar/CEMILAN/kerupuk_emping.jpg",
     },
 
     // >>> DUPLIKASI BAGIAN MENU DI BAWAH INI UNTUK MENAMBAHKAN MENU BARU <<<
     // Salin satu objek { ... }, tempel sebelum penutup array, lalu ubah id (unik),
     // name, price, category ("makanan"/"minuman"), emoji, image, dan description.
     // Pastikan koma setelah objek sebelumnya. Jangan menduplikasi template HTML.
+    // minuman
     {
-        id: 2,
+        id: 9,
         name: "Nama Minuman",
         price: 10000,
         category: "minuman",
@@ -33,6 +335,7 @@ const initialMenu = [
         image: "images/minuman-1.jpg",
         description: "Deskripsi minuman"
     }
+    
 ];
 const credentials = { kasir: "kasir123", pengelola: "pengelola123" };
 const roleNames = { pelanggan: "Pelanggan", kasir: "Kasir", pengelola: "Pengelola" };
@@ -54,22 +357,47 @@ let paymentMethod = "Tunai";
 let activeStaffTab = 0;
 let activeCategory = "semua";
 
+
 function loadDatabase() {
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+
     if (saved && Array.isArray(saved.menu) && Array.isArray(saved.orders)) {
-      // Menambahkan atribut visual bila data berasal dari versi demo sebelumnya.
-      saved.menu = saved.menu.map(item => {
-        const original = initialMenu.find(menu => menu.id === item.id) || {};
-        const inferredCategory = item.category || original.category ||
-          ([4, 5].includes(Number(item.id)) ? "minuman" : "makanan");
-        return { ...original, ...item, category: inferredCategory };
+
+      // Simpan data menu lama berdasarkan ID
+      const savedById = new Map(
+        saved.menu.map(item => [Number(item.id), item])
+      );
+
+      // Sinkronkan menu terbaru dari initialMenu
+      const syncedMenu = initialMenu.map(original => {
+        const stored = savedById.get(Number(original.id));
+
+        savedById.delete(Number(original.id));
+
+        return {
+          ...(stored || {}),
+          ...original,
+          id: Number(original.id),
+          available: stored?.available ?? original.available
+        };
       });
+
+      // Pertahankan menu lama yang tidak ada di initialMenu
+      const oldMenus = [...savedById.values()];
+
+      saved.menu = [...syncedMenu, ...oldMenus];
+
       return saved;
     }
+
   } catch (error) {
-    console.warn("Data SantaiOrder tidak dapat dibaca. Data demo baru dibuat.", error);
+    console.warn(
+      "Data SantaiOrder tidak dapat dibaca.",
+      error
+    );
   }
+
   return freshDatabase();
 }
 
