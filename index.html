@@ -145,7 +145,9 @@
                         </p>
                     </div>
 
-                    <div class="promo-emoji" aria-hidden="true">🏡 🍽️</div>
+                    <div class="banner-bawah">
+                        <img src="gambar/banner-ponsai.jpeg" alt="PonSai"> 
+                    </div>
                 </section>
             </section>
 
@@ -166,14 +168,7 @@
                 <div id="staff-content"></div>
             </section>
 
-            <!-- =========================================================
-                 TEMPLATE MENU (DUPLIKASI TAMPILAN)
-                 Untuk mengubah bentuk setiap kartu menu, edit bagian ini.
-                 Untuk menambah item menu baru, edit array initialMenu di script.js.
-                 ========================================================= -->
-
-<!-- TEMPLATE KARTU MENU: satu template untuk semua menu.
-     Tidak perlu menggandakan template ini saat menambah menu. -->
+<!-- TEMPLATE KARTU MENU -->
                 <template id="menu-card-template">
                     <article class="menu-card">
                         <div class="food-visual">
@@ -202,7 +197,7 @@
                 </template>
 
 
-            <!-- TEMPLATE ITEM KERANJANG: satu baris untuk setiap menu terpilih. -->
+            <!-- ITEM KERANJANG -->
             <template id="cart-item-template">
                 <div class="cart-item">
                     <div>
@@ -229,7 +224,7 @@
                 </div>
             </template>
 
-            <!-- POPUP PEMBAYARAN DAN STRUK: satu komponen dipakai untuk QRIS, tunai, pelanggan, dan kasir. -->
+            <!-- POPUP PEMBAYARAN DAN STRUK -->
         <div class="modal-backdrop hidden" id="payment-modal" role="dialog" aria-modal="true" aria-labelledby="payment-modal-title">
             <div class="modal-card">
                 <button class="modal-close" type="button" id="close-payment-modal" aria-label="Tutup">×</button>
@@ -237,7 +232,7 @@
             </div>
         </div>
 
-        <!-- TEMPLATE KARTU PESANAN: dipakai dashboard kasir dan dapur. -->
+        <!-- KARTU PESANAN -->
             <template id="order-card-template">
                 <article class="order-card">
                     <div class="order-card-top">
@@ -258,7 +253,7 @@
 
         </main>
 
-        <!-- FOOTER / MENU KONTAK: ubah isi kontak di bagian ini bila diperlukan. -->
+        <!-- FOOTER / MENU KONTAK -->
         <footer class="footer" id="kontak">
             <a class="footer-brand" href="#" data-action="home">
                 <img src="gambar/desain logo ponsai.png" alt="Logo PonSai" class="brand-logo">
