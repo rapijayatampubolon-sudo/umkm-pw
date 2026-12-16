@@ -1,6 +1,3 @@
-/* ==========================================================
-   PONSAI STYLESHEET (BERSIH & TERSTRUKTUR)
-   ========================================================== */
 :root {
     --coffee: #5b230b;
     --coffee-light: #935a2a;
@@ -40,7 +37,7 @@ h3 { font-size: 14px; margin-bottom: 7px; }
 .site-shell { min-height: 100vh; display: flex; flex-direction: column; }
 .page-content { width: min(1190px, 90%); margin: 0 auto; padding: 34px 0 56px; flex: 1 0 auto; }
 
-/* HEADER & NAVIGASI (orang 3)*/
+/* HEADER & NAVIGASI */
 .topbar {
     width: 100%;
     min-height: 80px;
@@ -75,7 +72,7 @@ h3 { font-size: 14px; margin-bottom: 7px; }
 .top-actions { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
 .role-indicator { color: var(--coffee); font-size: 12px; font-weight: 700; }
 
-/* TOMBOL & INPUT (orang 3) */
+/* TOMBOL & INPUT */
 .button {
     border: 0;
     border-radius: 7px;
@@ -118,7 +115,7 @@ input, select {
 }
 input:focus, select:focus { border-color: var(--coffee); }
 
-/* HALAMAN LOGIN (orang 3) */
+/* HALAMAN LOGIN */
 .login-view {
     min-height: 560px;
     display: grid;
@@ -185,9 +182,7 @@ input:focus, select:focus { border-color: var(--coffee); }
 .staff-form input, .staff-form select { margin-bottom: 14px; }
 .form-error { color: var(--red); font-size: 11px; font-weight: 700; min-height: 14px; margin: 8px 0 0; }
 
-/* BANNER & KATEGORI MENU (orang 4)*/
-
-/* BANNER & KATEGORI MENU (orang 4) */
+/* BANNER & KATEGORI MENU */
 .welcome-banner {
     position: relative;
     min-height: 250px;
@@ -210,7 +205,6 @@ input:focus, select:focus { border-color: var(--coffee); }
     z-index: 0;
 }
 
-/* Lapisan gelap agar tulisan terbaca */
 .banner-overlay {
     position: absolute;
     inset: 0;
@@ -278,7 +272,7 @@ input:focus, select:focus { border-color: var(--coffee); }
 }
 .category-pill.active { background: var(--coffee); color: var(--white); border-color: var(--coffee); }
 
-/* KARTU MENU (orang 4) */
+/* KARTU MENU */
 .menu-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .menu-card {
     background: var(--white);
@@ -314,7 +308,7 @@ input:focus, select:focus { border-color: var(--coffee); }
 .menu-card-footer { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
 .availability { font-size: 9px; font-weight: 600; color: var(--ink); }
 
-/* KERANJANG (orang 4) */
+/* KERANJANG */
 .cart-panel {
     background: var(--white);
     border: 1px solid var(--olive);
@@ -386,7 +380,7 @@ input:focus, select:focus { border-color: var(--coffee); }
 #payment-method { margin-bottom: 10px; }
 .helper-text { font-size: 10px; line-height: 1.5; margin: 8px 0 0; }
 
-/* LACAK PESANAN & PROMO BAWAH (orang 4) */
+/* LACAK PESANAN & PROMO BAWAH */
 .tracking-panel { margin-top: 34px; }
 .tracking-list { display: grid; gap: 10px; }
 .tracking-card {
@@ -419,9 +413,23 @@ input:focus, select:focus { border-color: var(--coffee); }
 }
 .bottom-promo h2 { font-size: 21px; margin-bottom: 5px; color: var(--ink); }
 .bottom-promo p { font-size: 11px; color: var(--muted); margin: 0; }
-.promo-emoji { font-size: 36px; background: #f4d9b9; padding: 15px 24px; border-radius: 12px; flex-shrink: 0; }
+.banner-bawah {
+    width: 235px;
+    height: 125px;
+    background: #f4d9b9;
+    border-radius: 12px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
 
-/* DASHBOARD STAF (orang 4) */
+.banner-bawah img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* DASHBOARD STAF */
 .dashboard-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 6px 0 22px; }
 .dashboard-heading h1 { font-size: 32px; margin: 0 0 4px; }
 .dashboard-heading p { font-size: 11px; margin: 0; }
@@ -488,7 +496,7 @@ th { background: var(--cream-soft); color: var(--coffee); font-size: 10px; }
 .empty-state { background: var(--white); border: 1px dashed var(--olive); border-radius: 10px; }
 .report-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 
-/* MODAL PEMBAYARAN & STRUK (orang 4) */
+/* MODAL PEMBAYARAN & STRUK */
 .modal-backdrop {
     position: fixed;
     inset: 0;
@@ -540,7 +548,7 @@ th { background: var(--cream-soft); color: var(--coffee); font-size: 10px; }
 .receipt-total { display: flex; justify-content: space-between; padding: 10px 0 4px; font-size: 15px; color: var(--coffee); }
 .modal-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
 
-/* FOOTER (orang 3) */
+/* FOOTER */
 .footer {
     width: 100%;
     padding: 28px clamp(20px, 5.5vw, 105px);
@@ -556,7 +564,7 @@ th { background: var(--cream-soft); color: var(--coffee); font-size: 10px; }
 .footer > div > span { display: block; font-size: 11px; }
 .copyright { grid-column: 1 / -1; border-top: 1px solid rgba(255, 255, 255, .35); padding-top: 14px; font-size: 10px; }
 
-/* RESPONSIVE TABLET (<= 900px) (orang 4) */
+/* RESPONSIVE TABLET */
 @media (max-width: 900px) {
     .login-view { gap: 5%; }
     .menu-layout { grid-template-columns: minmax(0, 1fr); }
@@ -565,7 +573,7 @@ th { background: var(--cream-soft); color: var(--coffee); font-size: 10px; }
     .cashier-stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* RESPONSIVE HP (<= 620px) (orang 4) */
+/* RESPONSIVE HP */
 @media (max-width: 620px) {
     .topbar { min-height: 68px; padding: 10px 16px; flex-wrap: wrap; row-gap: 8px; }
     .main-nav { order: 3; flex: 1 0 100%; gap: 24px; padding-bottom: 2px; }
