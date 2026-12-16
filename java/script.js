@@ -165,7 +165,7 @@ const initialMenu = MENU_DATA.map(([id, name, price, category, image, descriptio
     price,
     category,
     available: true,
-    image: `Gambar Menu/${image}`,
+    image: `gambar/${image}`,
     description
 }));
 
