@@ -463,7 +463,7 @@ function closeModal() {
 function showPaymentModal(order) {
     const isQR = order.method === "QRIS";
     const infoBox = isQR
-        ? `<div class="qr-demo"><div class="qr-placeholder"><span>PON<br>SAI</span></div><strong>${money(order.total)}</strong><p>QRIS pembayaran PonSai.</p></div>`
+        ? `<div class="qr"><div class="qr-placeholder"><span>PON<br>SAI</span></div><strong>${money(order.total)}</strong><p>QRIS pembayaran PonSai.</p></div>`
         : `<div class="cash-instruction"><span class="cash-icon">💵</span><strong>Silakan bayar ke kasir</strong><p>Tunjukkan nomor pesanan dan struk berikut kepada kasir. Pesanan diproses setelah pembayaran dikonfirmasi.</p></div>`;
 
     openModal(`
