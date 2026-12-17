@@ -519,8 +519,8 @@ th { background: var(--cream-soft); color: var(--coffee); font-size: 10px; }
     box-shadow: 0 24px 60px rgba(0, 0, 0, .28);
 }
 .modal-close { position: absolute; right: 14px; top: 10px; border: 0; background: transparent; color: var(--coffee); font-size: 26px; cursor: pointer; }
-.qr-demo, .cash-instruction { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 9px; padding: 16px; border-radius: 12px; margin-bottom: 16px; }
-.qr-demo { border: 1px solid var(--olive); background: #fff; }
+.qr, .cash-instruction { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 9px; padding: 16px; border-radius: 12px; margin-bottom: 16px; }
+.qr { border: 1px solid var(--olive); background: #fff; }
 .qr-placeholder {
     width: 160px;
     height: 160px;
@@ -532,8 +532,8 @@ th { background: var(--cream-soft); color: var(--coffee); font-size: 10px; }
     outline: 1px solid #ddd;
 }
 .qr-placeholder span { background: #fff; padding: 4px 6px; font-size: 11px; font-weight: 900; line-height: 1.1; }
-.qr-demo strong { font-size: 22px; color: var(--coffee); }
-.qr-demo p { font-size: 11px; color: var(--red); font-weight: 700; margin: 0; }
+.qr strong { font-size: 22px; color: var(--coffee); }
+.qr p { font-size: 11px; color: var(--red); font-weight: 700; margin: 0; }
 .cash-instruction { background: #fff1d9; border: 1px solid #f1d7ae; }
 .cash-icon { font-size: 28px; }
 .cash-instruction p { font-size: 11px; margin: 0; max-width: 380px; }
